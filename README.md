@@ -2,6 +2,8 @@
 
 南昌大学电子信息工程本科生，研究机器人触觉与可见光定位。最近在手语教学机器人的食指上加了一枚力敏传感器，研究夹瓶时能否从电压变化中区分指套回弹和瓶身滑动。
 
+喜欢游泳、打篮球，也喜欢折腾硬件。遇到不太顺手的东西，总想试试能不能自己做一个。工作台上的[焊接吸烟器](https://zhzou.cn/extractor.html)和 [3D 打印零件收纳柜](https://zhzou.cn/drawers.html)就是这样来的。
+
 **[个人学术主页（zhzou.cn）](https://zhzou.cn/)** · [灵巧手抓握实验](https://zhzou.cn/grasp.html) · [单灯双目定位平台](https://zhzou.cn/positioning.html) · [可见光定位综述 · Physical Communication](https://www.sciencedirect.com/science/article/pii/S1874490726002521)
 
 ## 开源项目
